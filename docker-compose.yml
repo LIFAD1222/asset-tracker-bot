@@ -1,0 +1,28 @@
+version: '3.8'
+
+services:
+  db:
+    image: postgres:15
+    container_name: asset_tracker_db
+    environment:
+      POSTGRES_DB: asset_tracker
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: mysecretpassword
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_daten:/var/lib/postgresql/data
+
+  bot:
+    build: .
+    container_name: asset_tracker_bot
+    depends_on:
+      - db
+    environment:
+      DB_HOST: db
+    volumes:
+      - ./bot.log:/app/bot.log
+    restart: unless-stopped
+
+volumes:
+  postgres_daten:

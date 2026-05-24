@@ -1,0 +1,22 @@
+.env
+
+bot.log
+*.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# VS Code
+.vscode/
+
+# Docker
+postgres_data/
+
+
+.DS_Store
+Thumbs.db
