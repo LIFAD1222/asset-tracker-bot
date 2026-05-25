@@ -31,7 +31,7 @@ Voraussetzungen
 
 ### Schnellstart
 
-1. **Repository klonen:**
+**Repository klonen:**
 ```bash
 git clone https://github.com/LIFAD1222/asset-tracker-bot.git
 cd asset-tracker-bot
