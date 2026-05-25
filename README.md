@@ -1,8 +1,8 @@
-# Smart Asset Tracker & Analyse Bot 🤖📊
+# Smart Asset Tracker & Analyse Bot 
 
 Ein asynchroner Telegram-Bot zur Echtzeit-Überwachung von Finanzanlagen, entwickelt als Praxisprojekt für den IT-Quereinstieg.
 
-## 🚀 Funktionen
+Funktionen
 
 - **Echtzeit-Preisabfrage** für Kryptowährungen und Aktien (BTC, ETH, AAPL, TSLA, NVDA, GOLD, S&P500)
 - **7-Tage-Preisdiagramme** generiert mit Matplotlib
@@ -11,7 +11,7 @@ Ein asynchroner Telegram-Bot zur Echtzeit-Überwachung von Finanzanlagen, entwic
 - **Hintergrunddatensammlung** alle 15 Minuten über Yahoo Finance API
 - **Docker-Containerisierung** für portables Deployment
 
-## 🛠 Tech Stack
+Tech Stack
 
 - **Python 3.11+** mit asyncio
 - **Aiogram 3** — asynchrones Telegram-Bot-Framework
@@ -22,9 +22,9 @@ Ein asynchroner Telegram-Bot zur Echtzeit-Überwachung von Finanzanlagen, entwic
 - **APScheduler** — Cron-ähnliche Hintergrundjobs
 - **Docker & Docker Compose** — Containerisierung
 
-## 📦 Installation
+Installation
 
-### Voraussetzungen
+Voraussetzungen
 - Python 3.11+
 - Docker Desktop
 - Telegram Bot Token (von @BotFather)
